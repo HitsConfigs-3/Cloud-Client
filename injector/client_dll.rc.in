@@ -1,0 +1,7 @@
+// ---------------------------------------------------------------------------
+// Recurso RCDATA con CloudClient.dll (generado por CMake en build/embedded).
+// CloudLoader.exe lo extrae a %LOCALAPPDATA%\CloudClient\CloudClient.dll al
+// arrancar, de modo que el usuario recibe UN solo archivo.
+// ---------------------------------------------------------------------------
+#define IDR_CLOUD_CLIENT_DLL 1000
+IDR_CLOUD_CLIENT_DLL RCDATA "@CLOUD_EMBED_DLL_NATIVE@"

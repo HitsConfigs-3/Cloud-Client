@@ -1,0 +1,7 @@
+#include <windows.h>
+
+// Icono del exe (barra de tareas / alt-tab / explorer): la nube de Cloud Client.
+// El logo de la marca (cloudloader.ico) en 16/20/24/32/40/48/64/128/256 px.
+// La interfaz del loader dibuja, aparte, la mascara de nubes de la marca
+// (Render/CloudIcon.h): el .ico es el render de marca, no la silueta plana.
+1 ICON "cloudloader.ico"
